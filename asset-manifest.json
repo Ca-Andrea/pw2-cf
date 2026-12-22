@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/pw2-cf/static/css/main.877edea3.css",
+    "main.js": "/pw2-cf/static/js/main.8370b9fe.js",
+    "index.html": "/pw2-cf/index.html",
+    "main.877edea3.css.map": "/pw2-cf/static/css/main.877edea3.css.map",
+    "main.8370b9fe.js.map": "/pw2-cf/static/js/main.8370b9fe.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.877edea3.css",
+    "static/js/main.8370b9fe.js"
+  ]
+}
